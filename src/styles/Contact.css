@@ -1,0 +1,30 @@
+body{margin:0;background:#16213E}
+*{box-sizing:border-box}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #06B6D4;outline-offset:3px}
+.ct{font-family:'Space Grotesk','Cairo',sans-serif;color:#16213E;background:#fff;line-height:1.6}
+.ct-wrap{max-width:1296px;margin:0 auto;padding:0 24px}
+.ct-soft{background:#F6F5F1}
+.ct-lbl{display:inline-block;font-size:14px;font-weight:700;color:#0E7490;margin-bottom:14px}
+.ct[dir=ltr] .ct-lbl{letter-spacing:.14em;text-transform:uppercase}
+.ct-lead{margin:0;font-size:20px;line-height:1.7;color:#4A5168;max-width:720px}
+.ct-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
+.ct-card{background:#fff;border:1.5px solid #E1E6EF;border-radius:20px;padding:28px}
+.ct-list{display:flex;flex-direction:column;gap:16px}
+.ct-row{display:flex;gap:16px;align-items:flex-start}
+.ct-ic{width:48px;height:48px;border-radius:14px;background:#E6F7FB;display:flex;align-items:center;justify-content:center;flex:none}
+.ct-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;font:700 17px/1 'Space Grotesk','Cairo',sans-serif;text-decoration:none;cursor:pointer;border:2px solid #16213E;background:#fff;color:#16213E}
+.ct-btn.c{background:#06B6D4;border-color:#06B6D4}
+.ct-btn.s{min-height:44px;padding:0 16px;font-size:15px;border-radius:12px}
+.ct-fld{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:16px}
+.ct-fld input,.ct-fld textarea{width:100%;min-height:52px;padding:12px 14px;border-radius:12px;border:2px solid #16213E;font:500 17px/1.4 'Space Grotesk','Cairo',sans-serif;color:#16213E;background:#fff}
+.ct-fld textarea{min-height:130px;resize:vertical}
+.ct-err{color:#B42318;font-size:15px;font-weight:700}
+.ct-note{color:#4A5168;font-size:15px}
+@media (max-width:1024px){.ct-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){
+.ct-wrap{padding:0 16px}
+.ct-lead{font-size:18px}
+.ct-card{padding:20px}
+.ct-btn{flex:1 1 100%}
+.ct h1{font-size:34px !important}
+}

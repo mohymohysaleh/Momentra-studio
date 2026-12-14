@@ -1,0 +1,14 @@
+body{margin:0}
+a:focus-visible,button:focus-visible{outline:3px solid #06B6D4;outline-offset:3px}
+.nvl:hover{border-bottom-color:#06B6D4 !important}
+.nvb{display:none}
+.nvp a:hover{background:#F6F5F1}
+@media (max-width:1100px){
+.nvd{display:none !important}
+.nvb{display:inline-flex !important}
+}
+@media (max-width:640px){
+.nvcta{display:none !important}
+.nvbar{font-size:13px !important;padding:8px 14px !important}
+.nvh{height:72px !important}
+}

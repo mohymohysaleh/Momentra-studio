@@ -1,0 +1,13 @@
+body{margin:0}
+a:focus-visible,button:focus-visible{outline:3px solid #06B6D4;outline-offset:3px}
+.fl{color:#C9D2E3;text-decoration:none;font-size:16px;display:inline-block;padding:6px 0}
+.fl:hover{color:#fff;text-decoration:underline}
+.wafab{display:none}
+@media (max-width:1024px){
+.ftg{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+@media (max-width:640px){
+.ftg{grid-template-columns:minmax(0,1fr) !important;gap:32px !important}
+.ftw{padding:48px 0 96px !important}
+.wafab{display:flex}
+}
